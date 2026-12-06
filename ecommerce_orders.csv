@@ -1,0 +1,501 @@
+order_id,order_date,customer_id,category,product,city,quantity,list_price,discount_rate,net_sales,sales_channel,order_status
+ORD0001,2025-03-29,CUST117,Fashion,Jacket,Hyderabad,1,1938,0.0,1938.0,Website,Delivered
+ORD0002,2025-01-22,CUST089,Electronics,Headphones,Delhi,3,2933,0.0,8799.0,Mobile App,Delivered
+ORD0003,2025-11-03,CUST135,Electronics,Headphones,Pune,1,689,0.05,654.55,Mobile App,Delivered
+ORD0004,2025-09-21,CUST035,Sports,Dumbbells,Chennai,1,1728,0.1,1555.2,Mobile App,Delivered
+ORD0005,2025-09-27,CUST095,Beauty,Moisturizer,Chennai,2,879,0.15,1494.3,Website,Delivered
+ORD0006,2025-02-10,CUST015,Fashion,Jacket,Pune,1,1091,0.05,1036.45,Website,Cancelled
+ORD0007,2025-08-19,CUST041,Beauty,Shampoo,Hyderabad,1,438,0.0,438.0,Marketplace,Delivered
+ORD0008,2025-01-05,CUST142,Fashion,Jacket,Bengaluru,2,1870,0.15,3179.0,Mobile App,Delivered
+ORD0009,2025-08-19,CUST143,Electronics,Smart Watch,Bengaluru,1,1363,0.15,1158.55,Website,Returned
+ORD0010,2025-12-06,CUST030,Home & Kitchen,Bedsheet,Chennai,1,2943,0.0,2943.0,Mobile App,Delivered
+ORD0011,2025-05-17,CUST062,Sports,Yoga Mat,Pune,1,959,0.05,911.05,Mobile App,Delivered
+ORD0012,2025-10-22,CUST130,Fashion,Sneakers,Bengaluru,1,1436,0.0,1436.0,Website,Delivered
+ORD0013,2025-06-09,CUST068,Electronics,Wireless Mouse,Bengaluru,4,1354,0.05,5145.2,Mobile App,Delivered
+ORD0014,2025-12-15,CUST003,Beauty,Perfume,Hyderabad,2,758,0.05,1440.2,Website,Delivered
+ORD0015,2025-12-04,CUST104,Beauty,Sunscreen,Delhi,1,1078,0.05,1024.1,Mobile App,Delivered
+ORD0016,2025-05-20,CUST037,Electronics,Bluetooth Speaker,Bengaluru,1,1123,0.0,1123.0,Website,Delivered
+ORD0017,2025-04-14,CUST084,Beauty,Sunscreen,Chennai,3,736,0.0,2208.0,Website,Delivered
+ORD0018,2025-10-04,CUST048,Home & Kitchen,Cookware Set,Hyderabad,1,1954,0.0,1954.0,Mobile App,Delivered
+ORD0019,2025-12-31,CUST051,Beauty,Face Wash,Chennai,1,899,0.2,719.2,Marketplace,Delivered
+ORD0020,2025-02-04,CUST049,Fashion,T-Shirt,Delhi,2,1804,0.0,3608.0,Marketplace,Delivered
+ORD0021,2025-04-26,CUST067,Fashion,Sneakers,Mumbai,2,601,0.2,961.6,Mobile App,Returned
+ORD0022,2025-04-14,CUST137,Beauty,Moisturizer,Bengaluru,2,639,0.0,1278.0,Mobile App,Delivered
+ORD0023,2025-11-17,CUST008,Fashion,Jeans,Chennai,2,824,0.1,1483.2,Marketplace,Delivered
+ORD0024,2025-05-30,CUST058,Fashion,Backpack,Mumbai,2,2282,0.2,3651.2,Website,Delivered
+ORD0025,2025-12-16,CUST047,Beauty,Sunscreen,Bengaluru,1,1276,0.15,1084.6,Mobile App,Delivered
+ORD0026,2025-12-12,CUST117,Sports,Running Shoes,Chennai,2,2060,0.05,3914.0,Marketplace,Delivered
+ORD0027,2025-09-29,CUST069,Fashion,Jeans,Chennai,3,1419,0.15,3618.45,Mobile App,Delivered
+ORD0028,2025-07-23,CUST144,Home & Kitchen,Bedsheet,Mumbai,2,1342,0.0,2684.0,Marketplace,Delivered
+ORD0029,2025-12-02,CUST002,Fashion,Jacket,Delhi,1,1931,0.1,1737.9,Marketplace,Delivered
+ORD0030,2025-03-06,CUST074,Beauty,Shampoo,Bengaluru,1,840,0.1,756.0,Website,Delivered
+ORD0031,2025-03-31,CUST115,Electronics,Bluetooth Speaker,Delhi,1,1253,0.15,1065.05,Mobile App,Delivered
+ORD0032,2025-06-26,CUST099,Fashion,Sneakers,Hyderabad,3,975,0.15,2486.25,Mobile App,Delivered
+ORD0033,2025-09-30,CUST113,Fashion,Jacket,Chennai,1,1848,0.0,1848.0,Mobile App,Delivered
+ORD0034,2025-02-21,CUST083,Fashion,Sneakers,Mumbai,1,375,0.2,300.0,Mobile App,Delivered
+ORD0035,2025-07-05,CUST142,Fashion,T-Shirt,Mumbai,2,1467,0.15,2493.9,Mobile App,Delivered
+ORD0036,2025-10-10,CUST122,Fashion,Jeans,Mumbai,4,1842,0.05,6999.6,Website,Delivered
+ORD0037,2025-03-11,CUST019,Sports,Skipping Rope,Pune,1,1574,0.1,1416.6,Mobile App,Delivered
+ORD0038,2025-05-28,CUST061,Fashion,Sneakers,Delhi,1,472,0.1,424.8,Mobile App,Delivered
+ORD0039,2025-02-13,CUST061,Electronics,Wireless Mouse,Pune,1,3940,0.2,3152.0,Website,Returned
+ORD0040,2025-01-01,CUST117,Sports,Running Shoes,Chennai,2,1799,0.0,3598.0,Mobile App,Delivered
+ORD0041,2025-05-02,CUST092,Electronics,Headphones,Hyderabad,4,3331,0.0,13324.0,Mobile App,Delivered
+ORD0042,2025-07-31,CUST141,Home & Kitchen,Desk Lamp,Chennai,1,2799,0.0,2799.0,Website,Returned
+ORD0043,2025-03-06,CUST146,Fashion,Jacket,Delhi,2,1097,0.05,2084.3,Mobile App,Delivered
+ORD0044,2025-11-07,CUST006,Fashion,Sneakers,Hyderabad,3,1933,0.0,5799.0,Marketplace,Cancelled
+ORD0045,2025-01-01,CUST051,Sports,Skipping Rope,Pune,2,3406,0.05,6471.4,Mobile App,Delivered
+ORD0046,2025-11-02,CUST012,Beauty,Moisturizer,Delhi,1,587,0.15,498.95,Mobile App,Delivered
+ORD0047,2025-07-11,CUST038,Sports,Yoga Mat,Mumbai,2,684,0.15,1162.8,Mobile App,Delivered
+ORD0048,2025-03-22,CUST133,Fashion,Jeans,Pune,1,1658,0.05,1575.1,Website,Returned
+ORD0049,2025-08-28,CUST115,Home & Kitchen,Desk Lamp,Delhi,1,1723,0.1,1550.7,Mobile App,Delivered
+ORD0050,2025-03-02,CUST122,Fashion,Backpack,Bengaluru,1,580,0.1,522.0,Website,Delivered
+ORD0051,2025-05-01,CUST056,Fashion,Jacket,Chennai,1,2268,0.1,2041.2,Website,Delivered
+ORD0052,2025-01-28,CUST078,Electronics,Headphones,Mumbai,2,1776,0.05,3374.4,Mobile App,Delivered
+ORD0053,2025-01-15,CUST119,Fashion,Sneakers,Pune,3,2074,0.05,5910.9,Website,Delivered
+ORD0054,2025-04-21,CUST111,Beauty,Moisturizer,Chennai,1,216,0.05,205.2,Mobile App,Delivered
+ORD0055,2025-11-11,CUST109,Fashion,Sneakers,Chennai,1,1841,0.0,1841.0,Mobile App,Delivered
+ORD0056,2025-02-09,CUST036,Electronics,Headphones,Chennai,3,4017,0.05,11448.45,Mobile App,Returned
+ORD0057,2025-05-13,CUST070,Sports,Yoga Mat,Mumbai,1,1708,0.15,1451.8,Website,Delivered
+ORD0058,2025-05-19,CUST100,Home & Kitchen,Mixer,Pune,1,903,0.1,812.7,Mobile App,Delivered
+ORD0059,2025-09-30,CUST009,Fashion,Jeans,Bengaluru,1,2360,0.1,2124.0,Mobile App,Delivered
+ORD0060,2025-05-17,CUST076,Beauty,Face Wash,Bengaluru,3,483,0.1,1304.1,Website,Delivered
+ORD0061,2025-01-05,CUST083,Home & Kitchen,Cookware Set,Bengaluru,1,2567,0.0,2567.0,Mobile App,Delivered
+ORD0062,2025-12-19,CUST023,Fashion,Jeans,Delhi,1,2163,0.05,2054.85,Website,Delivered
+ORD0063,2025-02-11,CUST015,Fashion,Jacket,Pune,3,2270,0.1,6129.0,Mobile App,Delivered
+ORD0064,2025-01-10,CUST005,Home & Kitchen,Cookware Set,Bengaluru,1,2586,0.1,2327.4,Marketplace,Delivered
+ORD0065,2025-04-25,CUST036,Home & Kitchen,Desk Lamp,Mumbai,1,2621,0.0,2621.0,Website,Delivered
+ORD0066,2025-08-06,CUST141,Electronics,Bluetooth Speaker,Chennai,1,3705,0.15,3149.25,Website,Delivered
+ORD0067,2025-10-14,CUST122,Beauty,Sunscreen,Delhi,3,276,0.1,745.2,Mobile App,Delivered
+ORD0068,2025-01-01,CUST063,Sports,Cricket Bat,Chennai,1,1455,0.15,1236.75,Mobile App,Delivered
+ORD0069,2025-03-16,CUST038,Fashion,T-Shirt,Mumbai,2,416,0.05,790.4,Mobile App,Delivered
+ORD0070,2025-06-10,CUST029,Sports,Cricket Bat,Bengaluru,1,959,0.0,959.0,Mobile App,Delivered
+ORD0071,2025-02-18,CUST071,Home & Kitchen,Mixer,Delhi,4,591,0.2,1891.2,Website,Delivered
+ORD0072,2025-01-18,CUST001,Fashion,Sneakers,Chennai,1,728,0.1,655.2,Mobile App,Delivered
+ORD0073,2025-05-11,CUST032,Home & Kitchen,Mixer,Mumbai,1,2170,0.0,2170.0,Website,Delivered
+ORD0074,2025-09-12,CUST072,Fashion,Backpack,Chennai,3,1132,0.0,3396.0,Website,Delivered
+ORD0075,2025-06-14,CUST142,Sports,Running Shoes,Mumbai,1,3111,0.15,2644.35,Website,Delivered
+ORD0076,2025-10-30,CUST148,Electronics,Power Bank,Bengaluru,1,1414,0.15,1201.9,Website,Delivered
+ORD0077,2025-12-08,CUST108,Home & Kitchen,Desk Lamp,Delhi,3,1529,0.0,4587.0,Marketplace,Delivered
+ORD0078,2025-09-03,CUST022,Sports,Yoga Mat,Bengaluru,1,1554,0.0,1554.0,Mobile App,Delivered
+ORD0079,2025-06-14,CUST122,Sports,Dumbbells,Hyderabad,1,3231,0.0,3231.0,Website,Delivered
+ORD0080,2025-07-09,CUST122,Electronics,Wireless Mouse,Chennai,1,4763,0.1,4286.7,Website,Delivered
+ORD0081,2025-10-22,CUST054,Beauty,Sunscreen,Mumbai,1,160,0.1,144.0,Mobile App,Returned
+ORD0082,2025-03-14,CUST040,Electronics,Wireless Mouse,Delhi,1,1250,0.1,1125.0,Mobile App,Delivered
+ORD0083,2025-12-20,CUST012,Home & Kitchen,Mixer,Bengaluru,1,357,0.0,357.0,Website,Delivered
+ORD0084,2025-05-29,CUST081,Sports,Yoga Mat,Pune,4,465,0.1,1674.0,Mobile App,Delivered
+ORD0085,2025-10-09,CUST086,Fashion,T-Shirt,Mumbai,2,788,0.1,1418.4,Website,Delivered
+ORD0086,2025-04-13,CUST017,Beauty,Sunscreen,Chennai,3,743,0.0,2229.0,Mobile App,Delivered
+ORD0087,2025-07-29,CUST016,Electronics,Bluetooth Speaker,Pune,3,3483,0.05,9926.55,Mobile App,Delivered
+ORD0088,2025-08-15,CUST123,Electronics,Bluetooth Speaker,Chennai,4,4846,0.15,16476.4,Mobile App,Delivered
+ORD0089,2025-12-25,CUST084,Fashion,Jacket,Pune,1,2071,0.0,2071.0,Mobile App,Delivered
+ORD0090,2025-11-01,CUST121,Fashion,Jeans,Hyderabad,1,731,0.05,694.45,Website,Returned
+ORD0091,2025-06-02,CUST052,Beauty,Sunscreen,Hyderabad,2,160,0.1,288.0,Website,Returned
+ORD0092,2025-09-16,CUST120,Home & Kitchen,Cookware Set,Chennai,3,1074,0.0,3222.0,Marketplace,Delivered
+ORD0093,2025-05-25,CUST003,Electronics,Wireless Mouse,Bengaluru,3,2413,0.05,6877.05,Website,Delivered
+ORD0094,2025-05-17,CUST076,Home & Kitchen,Mixer,Mumbai,3,1890,0.0,5670.0,Marketplace,Delivered
+ORD0095,2025-02-06,CUST060,Home & Kitchen,Bedsheet,Pune,1,2625,0.05,2493.75,Marketplace,Cancelled
+ORD0096,2025-02-09,CUST091,Electronics,Smart Watch,Pune,1,2896,0.1,2606.4,Website,Delivered
+ORD0097,2025-07-07,CUST007,Beauty,Shampoo,Pune,3,1343,0.1,3626.1,Marketplace,Delivered
+ORD0098,2025-10-22,CUST013,Electronics,Bluetooth Speaker,Chennai,1,4008,0.05,3807.6,Website,Delivered
+ORD0099,2025-11-15,CUST060,Electronics,Bluetooth Speaker,Chennai,2,1507,0.05,2863.3,Marketplace,Delivered
+ORD0100,2025-04-30,CUST050,Electronics,Headphones,Chennai,1,1540,0.0,1540.0,Marketplace,Returned
+ORD0101,2025-03-20,CUST058,Beauty,Sunscreen,Mumbai,2,1056,0.0,2112.0,Website,Delivered
+ORD0102,2025-06-24,CUST084,Sports,Cricket Bat,Chennai,1,3181,0.15,2703.85,Website,Delivered
+ORD0103,2025-01-15,CUST064,Sports,Running Shoes,Delhi,2,819,0.15,1392.3,Mobile App,Delivered
+ORD0104,2025-07-18,CUST131,Sports,Cricket Bat,Pune,4,1300,0.15,4420.0,Website,Delivered
+ORD0105,2025-11-15,CUST117,Sports,Cricket Bat,Mumbai,1,1951,0.0,1951.0,Marketplace,Delivered
+ORD0106,2025-08-05,CUST033,Fashion,Jacket,Hyderabad,1,1689,0.1,1520.1,Marketplace,Delivered
+ORD0107,2025-06-10,CUST097,Home & Kitchen,Mixer,Mumbai,1,841,0.0,841.0,Mobile App,Delivered
+ORD0108,2025-11-01,CUST104,Electronics,Smart Watch,Bengaluru,1,1417,0.0,1417.0,Website,Delivered
+ORD0109,2025-03-25,CUST062,Home & Kitchen,Mixer,Bengaluru,1,965,0.1,868.5,Mobile App,Delivered
+ORD0110,2025-01-12,CUST087,Home & Kitchen,Water Bottle,Hyderabad,2,1058,0.0,2116.0,Website,Delivered
+ORD0111,2025-05-30,CUST037,Electronics,Headphones,Delhi,2,4304,0.1,7747.2,Mobile App,Delivered
+ORD0112,2025-01-24,CUST148,Fashion,Jacket,Pune,1,1202,0.1,1081.8,Website,Delivered
+ORD0113,2025-10-22,CUST115,Sports,Dumbbells,Mumbai,3,1691,0.1,4565.7,Marketplace,Delivered
+ORD0114,2025-01-14,CUST078,Home & Kitchen,Cookware Set,Mumbai,2,2397,0.0,4794.0,Website,Delivered
+ORD0115,2025-05-25,CUST123,Home & Kitchen,Desk Lamp,Delhi,1,2528,0.0,2528.0,Marketplace,Delivered
+ORD0116,2025-04-03,CUST010,Home & Kitchen,Mixer,Hyderabad,2,2584,0.0,5168.0,Marketplace,Delivered
+ORD0117,2025-06-24,CUST049,Fashion,Sneakers,Delhi,3,875,0.1,2362.5,Mobile App,Delivered
+ORD0118,2025-01-01,CUST119,Sports,Running Shoes,Bengaluru,1,1293,0.0,1293.0,Mobile App,Returned
+ORD0119,2025-10-26,CUST126,Fashion,T-Shirt,Mumbai,2,789,0.2,1262.4,Website,Cancelled
+ORD0120,2025-01-08,CUST085,Home & Kitchen,Bedsheet,Delhi,1,2681,0.15,2278.85,Mobile App,Delivered
+ORD0121,2025-03-17,CUST072,Electronics,Bluetooth Speaker,Delhi,2,2974,0.1,5353.2,Mobile App,Delivered
+ORD0122,2025-03-30,CUST013,Electronics,Smart Watch,Delhi,2,2908,0.15,4943.6,Website,Delivered
+ORD0123,2025-12-31,CUST075,Electronics,Bluetooth Speaker,Delhi,1,2167,0.0,2167.0,Website,Delivered
+ORD0124,2025-04-12,CUST011,Electronics,Wireless Mouse,Bengaluru,1,2690,0.05,2555.5,Website,Delivered
+ORD0125,2025-05-13,CUST048,Beauty,Face Wash,Pune,1,778,0.0,778.0,Website,Delivered
+ORD0126,2025-04-27,CUST124,Fashion,Jeans,Delhi,2,320,0.15,544.0,Mobile App,Delivered
+ORD0127,2025-05-24,CUST106,Electronics,Smart Watch,Hyderabad,1,1463,0.05,1389.85,Mobile App,Delivered
+ORD0128,2025-11-08,CUST042,Sports,Dumbbells,Hyderabad,1,2456,0.1,2210.4,Mobile App,Delivered
+ORD0129,2025-01-09,CUST015,Beauty,Shampoo,Mumbai,1,875,0.0,875.0,Website,Delivered
+ORD0130,2025-06-16,CUST089,Sports,Yoga Mat,Mumbai,1,2828,0.15,2403.8,Marketplace,Delivered
+ORD0131,2025-10-20,CUST143,Fashion,Jacket,Bengaluru,1,1549,0.0,1549.0,Mobile App,Delivered
+ORD0132,2025-06-16,CUST024,Electronics,Smart Watch,Hyderabad,2,1269,0.05,2411.1,Marketplace,Delivered
+ORD0133,2025-07-15,CUST013,Fashion,Jacket,Delhi,1,2222,0.0,2222.0,Marketplace,Delivered
+ORD0134,2025-12-08,CUST070,Electronics,Smart Watch,Mumbai,1,2235,0.05,2123.25,Marketplace,Delivered
+ORD0135,2025-10-30,CUST055,Home & Kitchen,Water Bottle,Mumbai,1,1715,0.1,1543.5,Website,Delivered
+ORD0136,2025-04-28,CUST005,Beauty,Face Wash,Hyderabad,1,1452,0.2,1161.6,Marketplace,Delivered
+ORD0137,2025-08-14,CUST142,Beauty,Perfume,Hyderabad,1,1162,0.05,1103.9,Website,Delivered
+ORD0138,2025-07-15,CUST055,Fashion,Jacket,Chennai,1,2166,0.05,2057.7,Marketplace,Delivered
+ORD0139,2025-06-07,CUST134,Sports,Skipping Rope,Bengaluru,1,843,0.1,758.7,Marketplace,Delivered
+ORD0140,2025-09-10,CUST054,Electronics,Smart Watch,Delhi,1,4725,0.1,4252.5,Marketplace,Delivered
+ORD0141,2025-01-25,CUST079,Home & Kitchen,Cookware Set,Hyderabad,1,1298,0.0,1298.0,Website,Delivered
+ORD0142,2025-02-12,CUST130,Electronics,Headphones,Hyderabad,1,1345,0.0,1345.0,Mobile App,Delivered
+ORD0143,2025-03-24,CUST137,Home & Kitchen,Water Bottle,Bengaluru,1,1526,0.2,1220.8,Website,Delivered
+ORD0144,2025-08-19,CUST063,Fashion,Backpack,Pune,2,1875,0.1,3375.0,Marketplace,Delivered
+ORD0145,2025-03-03,CUST149,Electronics,Power Bank,Chennai,1,2049,0.0,2049.0,Marketplace,Delivered
+ORD0146,2025-06-09,CUST139,Beauty,Perfume,Pune,1,1386,0.0,1386.0,Marketplace,Delivered
+ORD0147,2025-02-11,CUST021,Home & Kitchen,Desk Lamp,Mumbai,3,993,0.1,2681.1,Marketplace,Returned
+ORD0148,2025-08-20,CUST021,Beauty,Face Wash,Hyderabad,3,1183,0.0,3549.0,Mobile App,Delivered
+ORD0149,2025-03-28,CUST101,Sports,Yoga Mat,Pune,2,1689,0.2,2702.4,Website,Delivered
+ORD0150,2025-08-16,CUST139,Home & Kitchen,Bedsheet,Hyderabad,1,397,0.05,377.15,Marketplace,Delivered
+ORD0151,2025-08-08,CUST081,Electronics,Power Bank,Delhi,1,1272,0.0,1272.0,Marketplace,Delivered
+ORD0152,2025-09-12,CUST114,Electronics,Headphones,Mumbai,2,2113,0.05,4014.7,Marketplace,Delivered
+ORD0153,2025-07-02,CUST059,Sports,Skipping Rope,Chennai,2,771,0.0,1542.0,Mobile App,Delivered
+ORD0154,2025-04-29,CUST039,Sports,Running Shoes,Delhi,1,2419,0.15,2056.15,Website,Delivered
+ORD0155,2025-03-27,CUST150,Home & Kitchen,Cookware Set,Bengaluru,4,912,0.0,3648.0,Website,Delivered
+ORD0156,2025-06-20,CUST097,Beauty,Moisturizer,Bengaluru,1,237,0.1,213.3,Website,Delivered
+ORD0157,2025-01-03,CUST132,Beauty,Shampoo,Bengaluru,2,511,0.1,919.8,Mobile App,Delivered
+ORD0158,2025-03-31,CUST058,Electronics,Bluetooth Speaker,Chennai,2,1422,0.0,2844.0,Marketplace,Delivered
+ORD0159,2025-04-21,CUST125,Beauty,Perfume,Hyderabad,1,1243,0.0,1243.0,Mobile App,Delivered
+ORD0160,2025-07-07,CUST057,Home & Kitchen,Cookware Set,Pune,2,2702,0.0,5404.0,Website,Delivered
+ORD0161,2025-06-07,CUST082,Home & Kitchen,Bedsheet,Bengaluru,1,2797,0.05,2657.15,Website,Delivered
+ORD0162,2025-12-22,CUST019,Home & Kitchen,Bedsheet,Pune,1,791,0.0,791.0,Website,Delivered
+ORD0163,2025-06-10,CUST145,Fashion,Jeans,Chennai,1,775,0.0,775.0,Mobile App,Delivered
+ORD0164,2025-09-16,CUST107,Electronics,Headphones,Delhi,1,3971,0.2,3176.8,Mobile App,Delivered
+ORD0165,2025-12-15,CUST064,Beauty,Sunscreen,Pune,1,1475,0.15,1253.75,Mobile App,Delivered
+ORD0166,2025-04-10,CUST070,Sports,Running Shoes,Delhi,1,890,0.1,801.0,Website,Delivered
+ORD0167,2025-06-12,CUST014,Electronics,Headphones,Mumbai,2,1931,0.0,3862.0,Website,Delivered
+ORD0168,2025-01-21,CUST007,Fashion,Jacket,Chennai,1,2136,0.1,1922.4,Marketplace,Delivered
+ORD0169,2025-11-10,CUST021,Home & Kitchen,Desk Lamp,Mumbai,1,2789,0.1,2510.1,Website,Delivered
+ORD0170,2025-07-15,CUST127,Electronics,Wireless Mouse,Mumbai,1,4979,0.0,4979.0,Website,Delivered
+ORD0171,2025-07-17,CUST098,Home & Kitchen,Cookware Set,Delhi,1,2720,0.1,2448.0,Mobile App,Delivered
+ORD0172,2025-10-21,CUST059,Home & Kitchen,Mixer,Mumbai,2,684,0.0,1368.0,Marketplace,Delivered
+ORD0173,2025-08-01,CUST079,Home & Kitchen,Cookware Set,Chennai,1,1133,0.0,1133.0,Website,Delivered
+ORD0174,2025-08-15,CUST006,Sports,Dumbbells,Hyderabad,2,3418,0.05,6494.2,Mobile App,Delivered
+ORD0175,2025-03-26,CUST072,Electronics,Smart Watch,Delhi,4,3051,0.1,10983.6,Mobile App,Delivered
+ORD0176,2025-12-29,CUST040,Home & Kitchen,Water Bottle,Chennai,1,2684,0.15,2281.4,Website,Delivered
+ORD0177,2025-10-02,CUST032,Electronics,Smart Watch,Delhi,2,1187,0.2,1899.2,Marketplace,Delivered
+ORD0178,2025-08-11,CUST059,Sports,Skipping Rope,Bengaluru,4,1533,0.2,4905.6,Mobile App,Delivered
+ORD0179,2025-05-14,CUST060,Electronics,Headphones,Hyderabad,3,3569,0.15,9100.95,Marketplace,Delivered
+ORD0180,2025-07-09,CUST034,Home & Kitchen,Mixer,Delhi,1,725,0.15,616.25,Mobile App,Delivered
+ORD0181,2025-03-07,CUST047,Home & Kitchen,Mixer,Chennai,3,538,0.1,1452.6,Marketplace,Delivered
+ORD0182,2025-09-09,CUST077,Beauty,Sunscreen,Mumbai,2,609,0.15,1035.3,Mobile App,Delivered
+ORD0183,2025-05-27,CUST030,Electronics,Power Bank,Chennai,1,3097,0.0,3097.0,Mobile App,Delivered
+ORD0184,2025-11-23,CUST063,Fashion,Jeans,Delhi,4,382,0.0,1528.0,Website,Delivered
+ORD0185,2025-09-22,CUST064,Fashion,Backpack,Delhi,1,1760,0.0,1760.0,Mobile App,Delivered
+ORD0186,2025-12-27,CUST125,Home & Kitchen,Bedsheet,Chennai,1,1981,0.15,1683.85,Website,Cancelled
+ORD0187,2025-02-19,CUST149,Home & Kitchen,Cookware Set,Pune,3,2565,0.2,6156.0,Website,Delivered
+ORD0188,2025-03-06,CUST008,Home & Kitchen,Cookware Set,Pune,1,1597,0.0,1597.0,Mobile App,Delivered
+ORD0189,2025-12-14,CUST028,Sports,Yoga Mat,Hyderabad,1,428,0.0,428.0,Mobile App,Delivered
+ORD0190,2025-03-02,CUST012,Home & Kitchen,Water Bottle,Chennai,1,2042,0.0,2042.0,Website,Delivered
+ORD0191,2025-12-06,CUST056,Fashion,T-Shirt,Delhi,1,1166,0.05,1107.7,Mobile App,Delivered
+ORD0192,2025-08-21,CUST009,Electronics,Power Bank,Pune,3,840,0.0,2520.0,Website,Delivered
+ORD0193,2025-11-29,CUST127,Home & Kitchen,Bedsheet,Chennai,1,646,0.2,516.8,Website,Delivered
+ORD0194,2025-01-08,CUST091,Beauty,Perfume,Chennai,2,252,0.15,428.4,Website,Delivered
+ORD0195,2025-05-27,CUST084,Electronics,Headphones,Delhi,2,4533,0.05,8612.7,Website,Delivered
+ORD0196,2025-04-28,CUST121,Fashion,Jeans,Hyderabad,2,501,0.1,901.8,Website,Delivered
+ORD0197,2025-10-28,CUST101,Beauty,Perfume,Pune,1,568,0.05,539.6,Marketplace,Delivered
+ORD0198,2025-03-14,CUST122,Fashion,T-Shirt,Chennai,1,1761,0.0,1761.0,Mobile App,Delivered
+ORD0199,2025-11-09,CUST118,Beauty,Shampoo,Hyderabad,2,1248,0.0,2496.0,Mobile App,Delivered
+ORD0200,2025-06-06,CUST146,Home & Kitchen,Desk Lamp,Hyderabad,1,1082,0.0,1082.0,Website,Delivered
+ORD0201,2025-11-17,CUST031,Beauty,Sunscreen,Hyderabad,1,1079,0.2,863.2,Website,Cancelled
+ORD0202,2025-09-19,CUST059,Electronics,Power Bank,Pune,1,1678,0.05,1594.1,Mobile App,Delivered
+ORD0203,2025-02-28,CUST126,Sports,Skipping Rope,Hyderabad,1,2666,0.0,2666.0,Website,Cancelled
+ORD0204,2025-02-11,CUST098,Beauty,Perfume,Pune,1,514,0.15,436.9,Website,Delivered
+ORD0205,2025-12-20,CUST139,Fashion,Backpack,Hyderabad,1,658,0.0,658.0,Mobile App,Cancelled
+ORD0206,2025-04-11,CUST118,Sports,Yoga Mat,Bengaluru,2,1557,0.15,2646.9,Website,Delivered
+ORD0207,2025-02-15,CUST012,Home & Kitchen,Cookware Set,Chennai,1,725,0.0,725.0,Website,Delivered
+ORD0208,2025-09-06,CUST082,Sports,Running Shoes,Hyderabad,2,2196,0.05,4172.4,Marketplace,Delivered
+ORD0209,2025-12-18,CUST072,Home & Kitchen,Cookware Set,Bengaluru,1,365,0.15,310.25,Website,Delivered
+ORD0210,2025-02-23,CUST138,Electronics,Smart Watch,Mumbai,3,3267,0.1,8820.9,Mobile App,Delivered
+ORD0211,2025-09-21,CUST026,Beauty,Face Wash,Delhi,1,1476,0.2,1180.8,Website,Delivered
+ORD0212,2025-05-07,CUST001,Electronics,Headphones,Hyderabad,3,3458,0.1,9336.6,Mobile App,Delivered
+ORD0213,2025-06-22,CUST034,Fashion,Jeans,Pune,1,2314,0.15,1966.9,Marketplace,Delivered
+ORD0214,2025-10-22,CUST136,Fashion,T-Shirt,Chennai,1,1336,0.0,1336.0,Website,Delivered
+ORD0215,2025-12-03,CUST023,Electronics,Smart Watch,Chennai,3,936,0.0,2808.0,Mobile App,Delivered
+ORD0216,2025-09-17,CUST059,Home & Kitchen,Desk Lamp,Mumbai,2,2705,0.1,4869.0,Mobile App,Delivered
+ORD0217,2025-03-29,CUST050,Sports,Dumbbells,Delhi,2,2591,0.15,4404.7,Website,Returned
+ORD0218,2025-11-03,CUST141,Electronics,Headphones,Bengaluru,1,3124,0.1,2811.6,Marketplace,Delivered
+ORD0219,2025-01-23,CUST149,Sports,Skipping Rope,Bengaluru,1,3248,0.0,3248.0,Mobile App,Returned
+ORD0220,2025-10-25,CUST145,Beauty,Face Wash,Pune,2,1128,0.1,2030.4,Mobile App,Delivered
+ORD0221,2025-07-29,CUST141,Sports,Cricket Bat,Hyderabad,1,1728,0.1,1555.2,Marketplace,Delivered
+ORD0222,2025-08-04,CUST008,Home & Kitchen,Bedsheet,Hyderabad,2,2918,0.0,5836.0,Mobile App,Delivered
+ORD0223,2025-11-09,CUST049,Home & Kitchen,Cookware Set,Chennai,2,605,0.05,1149.5,Marketplace,Delivered
+ORD0224,2025-04-21,CUST102,Electronics,Bluetooth Speaker,Delhi,1,4248,0.05,4035.6,Marketplace,Delivered
+ORD0225,2025-06-30,CUST134,Beauty,Face Wash,Pune,4,253,0.15,860.2,Website,Delivered
+ORD0226,2025-06-09,CUST075,Electronics,Wireless Mouse,Delhi,1,1219,0.1,1097.1,Mobile App,Delivered
+ORD0227,2025-03-20,CUST124,Electronics,Power Bank,Hyderabad,1,694,0.05,659.3,Website,Returned
+ORD0228,2025-03-31,CUST106,Sports,Skipping Rope,Delhi,1,482,0.0,482.0,Mobile App,Delivered
+ORD0229,2025-02-18,CUST052,Home & Kitchen,Bedsheet,Chennai,4,1256,0.0,5024.0,Website,Delivered
+ORD0230,2025-06-10,CUST015,Sports,Yoga Mat,Pune,2,2756,0.0,5512.0,Marketplace,Returned
+ORD0231,2025-01-08,CUST108,Home & Kitchen,Water Bottle,Delhi,1,2007,0.15,1705.95,Website,Cancelled
+ORD0232,2025-07-06,CUST090,Home & Kitchen,Desk Lamp,Chennai,2,2140,0.05,4066.0,Mobile App,Delivered
+ORD0233,2025-10-12,CUST059,Fashion,Sneakers,Pune,1,1185,0.0,1185.0,Marketplace,Returned
+ORD0234,2025-02-08,CUST081,Home & Kitchen,Water Bottle,Bengaluru,4,2775,0.1,9990.0,Marketplace,Delivered
+ORD0235,2025-02-24,CUST091,Sports,Running Shoes,Chennai,1,2037,0.0,2037.0,Mobile App,Delivered
+ORD0236,2025-03-30,CUST093,Home & Kitchen,Cookware Set,Delhi,1,916,0.05,870.2,Mobile App,Delivered
+ORD0237,2025-04-01,CUST082,Electronics,Power Bank,Hyderabad,4,4174,0.1,15026.4,Marketplace,Delivered
+ORD0238,2025-08-25,CUST068,Sports,Running Shoes,Pune,1,1674,0.0,1674.0,Mobile App,Delivered
+ORD0239,2025-02-09,CUST133,Fashion,Backpack,Pune,2,1432,0.15,2434.4,Marketplace,Delivered
+ORD0240,2025-11-20,CUST122,Sports,Dumbbells,Bengaluru,1,1831,0.0,1831.0,Mobile App,Delivered
+ORD0241,2025-03-10,CUST095,Beauty,Perfume,Chennai,2,620,0.05,1178.0,Mobile App,Delivered
+ORD0242,2025-11-13,CUST003,Home & Kitchen,Desk Lamp,Bengaluru,1,2977,0.0,2977.0,Website,Delivered
+ORD0243,2025-04-22,CUST126,Fashion,Sneakers,Bengaluru,2,2288,0.15,3889.6,Marketplace,Delivered
+ORD0244,2025-09-12,CUST009,Electronics,Smart Watch,Delhi,1,2491,0.0,2491.0,Marketplace,Delivered
+ORD0245,2025-03-22,CUST127,Fashion,Backpack,Mumbai,3,1958,0.0,5874.0,Mobile App,Delivered
+ORD0246,2025-03-14,CUST141,Fashion,T-Shirt,Chennai,1,808,0.0,808.0,Website,Cancelled
+ORD0247,2025-09-28,CUST100,Sports,Yoga Mat,Hyderabad,2,314,0.0,628.0,Mobile App,Delivered
+ORD0248,2025-10-10,CUST080,Beauty,Moisturizer,Chennai,2,1341,0.05,2547.9,Website,Returned
+ORD0249,2025-11-09,CUST072,Beauty,Sunscreen,Chennai,1,1324,0.15,1125.4,Mobile App,Delivered
+ORD0250,2025-04-07,CUST005,Beauty,Sunscreen,Delhi,2,1456,0.1,2620.8,Marketplace,Delivered
+ORD0251,2025-06-16,CUST033,Fashion,T-Shirt,Pune,1,318,0.0,318.0,Marketplace,Delivered
+ORD0252,2025-01-17,CUST066,Electronics,Power Bank,Chennai,2,3261,0.05,6195.9,Mobile App,Cancelled
+ORD0253,2025-07-27,CUST002,Home & Kitchen,Water Bottle,Hyderabad,2,2684,0.05,5099.6,Mobile App,Delivered
+ORD0254,2025-11-18,CUST053,Electronics,Power Bank,Mumbai,1,3100,0.1,2790.0,Mobile App,Delivered
+ORD0255,2025-03-24,CUST010,Home & Kitchen,Mixer,Pune,2,2805,0.0,5610.0,Marketplace,Delivered
+ORD0256,2025-10-28,CUST068,Sports,Cricket Bat,Delhi,2,2278,0.05,4328.2,Mobile App,Returned
+ORD0257,2025-06-27,CUST085,Electronics,Wireless Mouse,Delhi,3,675,0.1,1822.5,Mobile App,Delivered
+ORD0258,2025-07-31,CUST039,Fashion,T-Shirt,Delhi,1,1571,0.1,1413.9,Marketplace,Delivered
+ORD0259,2025-11-14,CUST058,Sports,Yoga Mat,Delhi,1,2500,0.05,2375.0,Mobile App,Delivered
+ORD0260,2025-12-24,CUST065,Sports,Dumbbells,Bengaluru,3,2886,0.1,7792.2,Mobile App,Delivered
+ORD0261,2025-07-06,CUST085,Fashion,T-Shirt,Mumbai,1,1692,0.0,1692.0,Mobile App,Delivered
+ORD0262,2025-05-19,CUST004,Beauty,Moisturizer,Chennai,1,241,0.0,241.0,Mobile App,Delivered
+ORD0263,2025-05-13,CUST092,Home & Kitchen,Desk Lamp,Pune,1,2027,0.0,2027.0,Mobile App,Delivered
+ORD0264,2025-01-23,CUST021,Beauty,Sunscreen,Pune,1,289,0.05,274.55,Mobile App,Delivered
+ORD0265,2025-01-06,CUST109,Beauty,Perfume,Bengaluru,1,1030,0.15,875.5,Website,Delivered
+ORD0266,2025-04-22,CUST045,Beauty,Face Wash,Delhi,1,802,0.1,721.8,Mobile App,Delivered
+ORD0267,2025-05-02,CUST138,Home & Kitchen,Desk Lamp,Hyderabad,1,887,0.15,753.95,Mobile App,Delivered
+ORD0268,2025-05-17,CUST033,Electronics,Power Bank,Chennai,1,2794,0.1,2514.6,Marketplace,Delivered
+ORD0269,2025-04-03,CUST048,Fashion,Jeans,Delhi,1,1677,0.1,1509.3,Mobile App,Returned
+ORD0270,2025-07-12,CUST062,Fashion,Jeans,Delhi,1,604,0.2,483.2,Marketplace,Delivered
+ORD0271,2025-11-08,CUST065,Fashion,Jacket,Pune,2,1703,0.1,3065.4,Marketplace,Delivered
+ORD0272,2025-05-19,CUST030,Home & Kitchen,Bedsheet,Delhi,1,908,0.05,862.6,Marketplace,Delivered
+ORD0273,2025-11-18,CUST077,Electronics,Headphones,Pune,1,2839,0.0,2839.0,Marketplace,Delivered
+ORD0274,2025-05-12,CUST060,Sports,Dumbbells,Hyderabad,1,2356,0.1,2120.4,Website,Delivered
+ORD0275,2025-05-16,CUST058,Sports,Cricket Bat,Pune,3,968,0.0,2904.0,Mobile App,Delivered
+ORD0276,2025-08-03,CUST131,Beauty,Shampoo,Pune,1,1044,0.05,991.8,Mobile App,Delivered
+ORD0277,2025-08-25,CUST130,Home & Kitchen,Water Bottle,Chennai,1,2825,0.0,2825.0,Marketplace,Delivered
+ORD0278,2025-03-03,CUST038,Beauty,Face Wash,Delhi,2,940,0.2,1504.0,Website,Returned
+ORD0279,2025-10-06,CUST119,Home & Kitchen,Mixer,Chennai,1,1859,0.15,1580.15,Marketplace,Delivered
+ORD0280,2025-04-30,CUST046,Beauty,Face Wash,Mumbai,1,757,0.1,681.3,Marketplace,Delivered
+ORD0281,2025-09-13,CUST038,Electronics,Smart Watch,Bengaluru,1,4672,0.15,3971.2,Marketplace,Delivered
+ORD0282,2025-07-06,CUST149,Beauty,Perfume,Bengaluru,3,402,0.0,1206.0,Mobile App,Delivered
+ORD0283,2025-09-13,CUST099,Electronics,Smart Watch,Bengaluru,1,665,0.0,665.0,Mobile App,Delivered
+ORD0284,2025-10-03,CUST048,Home & Kitchen,Mixer,Bengaluru,1,2980,0.05,2831.0,Marketplace,Delivered
+ORD0285,2025-04-23,CUST014,Fashion,Backpack,Bengaluru,1,1200,0.1,1080.0,Marketplace,Delivered
+ORD0286,2025-12-05,CUST065,Fashion,Jeans,Hyderabad,1,1239,0.1,1115.1,Mobile App,Delivered
+ORD0287,2025-07-26,CUST012,Electronics,Bluetooth Speaker,Chennai,2,4688,0.0,9376.0,Mobile App,Delivered
+ORD0288,2025-01-26,CUST075,Home & Kitchen,Water Bottle,Hyderabad,1,1054,0.1,948.6,Mobile App,Delivered
+ORD0289,2025-01-07,CUST045,Electronics,Bluetooth Speaker,Bengaluru,1,2887,0.1,2598.3,Marketplace,Delivered
+ORD0290,2025-11-09,CUST008,Beauty,Face Wash,Pune,4,614,0.1,2210.4,Website,Delivered
+ORD0291,2025-03-12,CUST108,Electronics,Headphones,Mumbai,2,3635,0.1,6543.0,Website,Delivered
+ORD0292,2025-12-26,CUST139,Fashion,Jeans,Chennai,1,2340,0.0,2340.0,Mobile App,Delivered
+ORD0293,2025-12-04,CUST127,Electronics,Bluetooth Speaker,Chennai,1,1136,0.15,965.6,Mobile App,Delivered
+ORD0294,2025-05-25,CUST065,Home & Kitchen,Cookware Set,Mumbai,1,2535,0.05,2408.25,Marketplace,Delivered
+ORD0295,2025-11-15,CUST013,Fashion,T-Shirt,Delhi,1,829,0.0,829.0,Marketplace,Returned
+ORD0296,2025-10-22,CUST089,Electronics,Smart Watch,Chennai,1,946,0.1,851.4,Marketplace,Delivered
+ORD0297,2025-03-13,CUST025,Beauty,Sunscreen,Pune,2,459,0.2,734.4,Mobile App,Delivered
+ORD0298,2025-07-19,CUST072,Home & Kitchen,Desk Lamp,Chennai,1,969,0.15,823.65,Website,Delivered
+ORD0299,2025-10-14,CUST084,Beauty,Sunscreen,Chennai,3,1428,0.1,3855.6,Marketplace,Delivered
+ORD0300,2025-09-30,CUST058,Home & Kitchen,Mixer,Mumbai,2,2223,0.1,4001.4,Marketplace,Returned
+ORD0301,2025-01-02,CUST145,Home & Kitchen,Bedsheet,Chennai,1,1770,0.1,1593.0,Marketplace,Delivered
+ORD0302,2025-07-21,CUST108,Fashion,Jeans,Pune,1,1890,0.15,1606.5,Website,Delivered
+ORD0303,2025-05-20,CUST136,Home & Kitchen,Desk Lamp,Bengaluru,3,2116,0.0,6348.0,Website,Delivered
+ORD0304,2025-04-12,CUST054,Beauty,Sunscreen,Delhi,2,573,0.05,1088.7,Website,Delivered
+ORD0305,2025-01-06,CUST147,Fashion,Jacket,Chennai,4,403,0.1,1450.8,Website,Delivered
+ORD0306,2025-09-04,CUST083,Home & Kitchen,Desk Lamp,Mumbai,2,1542,0.1,2775.6,Website,Delivered
+ORD0307,2025-05-17,CUST111,Fashion,Backpack,Hyderabad,1,1267,0.0,1267.0,Website,Delivered
+ORD0308,2025-06-01,CUST005,Fashion,Jeans,Bengaluru,1,1396,0.0,1396.0,Marketplace,Delivered
+ORD0309,2025-05-09,CUST089,Electronics,Headphones,Mumbai,3,2898,0.0,8694.0,Website,Delivered
+ORD0310,2025-10-29,CUST025,Fashion,T-Shirt,Pune,2,1183,0.0,2366.0,Mobile App,Delivered
+ORD0311,2025-08-15,CUST104,Fashion,Sneakers,Bengaluru,1,770,0.0,770.0,Mobile App,Delivered
+ORD0312,2025-08-25,CUST102,Sports,Cricket Bat,Pune,2,2846,0.0,5692.0,Website,Delivered
+ORD0313,2025-08-08,CUST122,Beauty,Shampoo,Chennai,2,866,0.1,1558.8,Website,Returned
+ORD0314,2025-11-17,CUST149,Fashion,Jeans,Delhi,1,1911,0.2,1528.8,Website,Delivered
+ORD0315,2025-09-19,CUST110,Beauty,Face Wash,Chennai,1,315,0.05,299.25,Mobile App,Delivered
+ORD0316,2025-02-27,CUST049,Beauty,Sunscreen,Delhi,2,824,0.0,1648.0,Mobile App,Returned
+ORD0317,2025-01-19,CUST063,Fashion,Sneakers,Bengaluru,2,1572,0.05,2986.8,Website,Delivered
+ORD0318,2025-12-29,CUST050,Home & Kitchen,Desk Lamp,Delhi,2,2193,0.05,4166.7,Mobile App,Delivered
+ORD0319,2025-12-12,CUST028,Home & Kitchen,Cookware Set,Pune,1,436,0.0,436.0,Mobile App,Delivered
+ORD0320,2025-05-05,CUST057,Fashion,Sneakers,Bengaluru,1,1880,0.15,1598.0,Website,Delivered
+ORD0321,2025-05-02,CUST108,Electronics,Smart Watch,Hyderabad,1,4181,0.0,4181.0,Marketplace,Delivered
+ORD0322,2025-11-19,CUST106,Fashion,Jeans,Bengaluru,1,1525,0.15,1296.25,Mobile App,Delivered
+ORD0323,2025-09-04,CUST011,Fashion,T-Shirt,Pune,2,1025,0.05,1947.5,Marketplace,Delivered
+ORD0324,2025-02-16,CUST116,Home & Kitchen,Mixer,Chennai,1,963,0.0,963.0,Marketplace,Delivered
+ORD0325,2025-01-25,CUST078,Home & Kitchen,Mixer,Bengaluru,2,1587,0.15,2697.9,Mobile App,Delivered
+ORD0326,2025-02-23,CUST075,Electronics,Power Bank,Delhi,3,3450,0.0,10350.0,Website,Delivered
+ORD0327,2025-09-03,CUST130,Beauty,Face Wash,Mumbai,2,447,0.05,849.3,Website,Delivered
+ORD0328,2025-01-08,CUST069,Fashion,Backpack,Mumbai,1,316,0.0,316.0,Website,Delivered
+ORD0329,2025-10-20,CUST029,Fashion,Backpack,Bengaluru,1,2105,0.15,1789.25,Mobile App,Delivered
+ORD0330,2025-08-12,CUST016,Home & Kitchen,Cookware Set,Mumbai,2,534,0.0,1068.0,Website,Delivered
+ORD0331,2025-11-25,CUST147,Fashion,Jeans,Chennai,1,2209,0.15,1877.65,Website,Delivered
+ORD0332,2025-10-27,CUST034,Beauty,Face Wash,Pune,1,787,0.1,708.3,Marketplace,Delivered
+ORD0333,2025-12-05,CUST095,Sports,Cricket Bat,Pune,1,2126,0.15,1807.1,Marketplace,Delivered
+ORD0334,2025-05-09,CUST139,Fashion,Jeans,Pune,1,315,0.1,283.5,Marketplace,Delivered
+ORD0335,2025-04-16,CUST024,Beauty,Face Wash,Hyderabad,3,1354,0.1,3655.8,Website,Delivered
+ORD0336,2025-11-01,CUST144,Sports,Cricket Bat,Mumbai,4,3178,0.15,10805.2,Mobile App,Delivered
+ORD0337,2025-02-11,CUST047,Fashion,T-Shirt,Pune,1,597,0.1,537.3,Mobile App,Delivered
+ORD0338,2025-01-10,CUST096,Electronics,Bluetooth Speaker,Delhi,1,4931,0.0,4931.0,Website,Delivered
+ORD0339,2025-01-15,CUST012,Home & Kitchen,Mixer,Pune,2,1172,0.05,2226.8,Mobile App,Delivered
+ORD0340,2025-02-05,CUST022,Home & Kitchen,Water Bottle,Chennai,1,1401,0.0,1401.0,Marketplace,Cancelled
+ORD0341,2025-05-29,CUST104,Home & Kitchen,Mixer,Bengaluru,3,912,0.0,2736.0,Mobile App,Delivered
+ORD0342,2025-04-08,CUST005,Beauty,Face Wash,Pune,2,830,0.15,1411.0,Marketplace,Delivered
+ORD0343,2025-09-08,CUST035,Fashion,Sneakers,Pune,1,775,0.05,736.25,Mobile App,Delivered
+ORD0344,2025-03-16,CUST054,Home & Kitchen,Water Bottle,Bengaluru,2,1520,0.0,3040.0,Mobile App,Delivered
+ORD0345,2025-01-29,CUST112,Sports,Cricket Bat,Bengaluru,2,1101,0.1,1981.8,Mobile App,Delivered
+ORD0346,2025-06-20,CUST141,Home & Kitchen,Desk Lamp,Pune,2,1952,0.0,3904.0,Website,Delivered
+ORD0347,2025-03-18,CUST137,Fashion,Jacket,Hyderabad,2,2335,0.0,4670.0,Mobile App,Delivered
+ORD0348,2025-08-08,CUST065,Sports,Cricket Bat,Bengaluru,2,1191,0.1,2143.8,Marketplace,Delivered
+ORD0349,2025-11-05,CUST088,Beauty,Sunscreen,Delhi,3,801,0.05,2282.85,Marketplace,Delivered
+ORD0350,2025-12-14,CUST023,Fashion,Backpack,Mumbai,2,1803,0.0,3606.0,Mobile App,Returned
+ORD0351,2025-04-03,CUST079,Fashion,Jacket,Chennai,1,1097,0.05,1042.15,Marketplace,Delivered
+ORD0352,2025-01-07,CUST022,Fashion,Jacket,Delhi,1,805,0.05,764.75,Marketplace,Delivered
+ORD0353,2025-08-06,CUST004,Home & Kitchen,Cookware Set,Delhi,1,1461,0.1,1314.9,Website,Delivered
+ORD0354,2025-05-26,CUST016,Electronics,Smart Watch,Bengaluru,1,2839,0.15,2413.15,Website,Delivered
+ORD0355,2025-01-18,CUST090,Home & Kitchen,Mixer,Pune,1,1339,0.15,1138.15,Website,Delivered
+ORD0356,2025-04-05,CUST101,Fashion,Jeans,Chennai,4,881,0.05,3347.8,Mobile App,Delivered
+ORD0357,2025-09-28,CUST002,Beauty,Sunscreen,Hyderabad,1,1334,0.0,1334.0,Website,Delivered
+ORD0358,2025-07-29,CUST113,Electronics,Power Bank,Mumbai,1,921,0.05,874.95,Marketplace,Delivered
+ORD0359,2025-08-12,CUST119,Beauty,Moisturizer,Delhi,2,293,0.05,556.7,Mobile App,Delivered
+ORD0360,2025-12-05,CUST010,Electronics,Smart Watch,Hyderabad,2,979,0.0,1958.0,Website,Delivered
+ORD0361,2025-06-28,CUST085,Fashion,Jacket,Bengaluru,4,1203,0.05,4571.4,Website,Delivered
+ORD0362,2025-01-01,CUST010,Home & Kitchen,Mixer,Bengaluru,2,1088,0.05,2067.2,Mobile App,Delivered
+ORD0363,2025-06-20,CUST134,Fashion,Jeans,Pune,1,2023,0.05,1921.85,Marketplace,Delivered
+ORD0364,2025-06-09,CUST111,Fashion,Backpack,Delhi,1,1642,0.0,1642.0,Mobile App,Delivered
+ORD0365,2025-01-25,CUST148,Fashion,T-Shirt,Chennai,1,1203,0.0,1203.0,Mobile App,Delivered
+ORD0366,2025-07-22,CUST147,Home & Kitchen,Cookware Set,Bengaluru,1,744,0.1,669.6,Website,Delivered
+ORD0367,2025-10-02,CUST082,Sports,Skipping Rope,Hyderabad,1,3184,0.1,2865.6,Mobile App,Delivered
+ORD0368,2025-10-21,CUST077,Home & Kitchen,Bedsheet,Chennai,1,2707,0.05,2571.65,Mobile App,Cancelled
+ORD0369,2025-03-06,CUST134,Electronics,Power Bank,Bengaluru,1,4129,0.15,3509.65,Mobile App,Delivered
+ORD0370,2025-03-29,CUST115,Fashion,Jacket,Bengaluru,2,2240,0.0,4480.0,Mobile App,Delivered
+ORD0371,2025-09-03,CUST117,Home & Kitchen,Bedsheet,Hyderabad,2,2409,0.0,4818.0,Mobile App,Delivered
+ORD0372,2025-09-16,CUST117,Fashion,Jeans,Bengaluru,1,1201,0.0,1201.0,Website,Delivered
+ORD0373,2025-05-06,CUST089,Beauty,Shampoo,Mumbai,1,302,0.05,286.9,Mobile App,Delivered
+ORD0374,2025-12-11,CUST125,Home & Kitchen,Bedsheet,Pune,1,2121,0.05,2014.95,Mobile App,Delivered
+ORD0375,2025-09-01,CUST125,Home & Kitchen,Bedsheet,Delhi,1,2839,0.0,2839.0,Mobile App,Delivered
+ORD0376,2025-03-20,CUST146,Sports,Skipping Rope,Mumbai,2,2544,0.1,4579.2,Marketplace,Delivered
+ORD0377,2025-10-25,CUST141,Beauty,Perfume,Hyderabad,1,1139,0.0,1139.0,Mobile App,Delivered
+ORD0378,2025-12-07,CUST089,Electronics,Wireless Mouse,Mumbai,2,3701,0.2,5921.6,Website,Delivered
+ORD0379,2025-12-06,CUST069,Electronics,Wireless Mouse,Bengaluru,2,3418,0.05,6494.2,Mobile App,Delivered
+ORD0380,2025-04-10,CUST007,Home & Kitchen,Mixer,Chennai,1,2480,0.1,2232.0,Website,Delivered
+ORD0381,2025-01-10,CUST034,Home & Kitchen,Bedsheet,Hyderabad,1,1546,0.15,1314.1,Website,Delivered
+ORD0382,2025-04-25,CUST126,Sports,Skipping Rope,Mumbai,1,2628,0.05,2496.6,Website,Delivered
+ORD0383,2025-08-02,CUST059,Electronics,Power Bank,Delhi,4,1707,0.0,6828.0,Marketplace,Delivered
+ORD0384,2025-08-18,CUST087,Electronics,Headphones,Delhi,2,4982,0.05,9465.8,Marketplace,Delivered
+ORD0385,2025-04-09,CUST116,Home & Kitchen,Desk Lamp,Chennai,2,1833,0.1,3299.4,Mobile App,Delivered
+ORD0386,2025-01-27,CUST015,Fashion,T-Shirt,Mumbai,1,2173,0.0,2173.0,Mobile App,Delivered
+ORD0387,2025-01-01,CUST034,Fashion,Jacket,Chennai,1,1811,0.05,1720.45,Website,Delivered
+ORD0388,2025-07-28,CUST101,Electronics,Bluetooth Speaker,Chennai,1,4498,0.05,4273.1,Marketplace,Delivered
+ORD0389,2025-03-26,CUST094,Fashion,Jacket,Chennai,2,1238,0.1,2228.4,Website,Delivered
+ORD0390,2025-08-02,CUST022,Fashion,Sneakers,Mumbai,1,1749,0.05,1661.55,Website,Delivered
+ORD0391,2025-06-10,CUST028,Electronics,Bluetooth Speaker,Mumbai,2,1012,0.1,1821.6,Website,Delivered
+ORD0392,2025-07-01,CUST113,Sports,Dumbbells,Pune,1,2310,0.0,2310.0,Mobile App,Delivered
+ORD0393,2025-05-26,CUST106,Sports,Dumbbells,Chennai,3,2108,0.15,5375.4,Website,Delivered
+ORD0394,2025-01-20,CUST072,Sports,Running Shoes,Delhi,3,2988,0.0,8964.0,Marketplace,Delivered
+ORD0395,2025-07-31,CUST126,Home & Kitchen,Bedsheet,Pune,1,860,0.05,817.0,Mobile App,Delivered
+ORD0396,2025-10-05,CUST056,Beauty,Moisturizer,Bengaluru,1,620,0.15,527.0,Website,Delivered
+ORD0397,2025-01-16,CUST123,Beauty,Face Wash,Pune,2,328,0.0,656.0,Mobile App,Delivered
+ORD0398,2025-07-25,CUST078,Electronics,Headphones,Bengaluru,3,4460,0.15,11373.0,Mobile App,Delivered
+ORD0399,2025-07-30,CUST146,Fashion,Backpack,Chennai,2,428,0.05,813.2,Mobile App,Delivered
+ORD0400,2025-05-10,CUST055,Fashion,Backpack,Mumbai,4,866,0.1,3117.6,Website,Cancelled
+ORD0401,2025-05-31,CUST071,Fashion,Jacket,Bengaluru,1,2178,0.15,1851.3,Marketplace,Delivered
+ORD0402,2025-08-14,CUST149,Sports,Yoga Mat,Chennai,1,3331,0.0,3331.0,Website,Delivered
+ORD0403,2025-07-28,CUST064,Sports,Dumbbells,Chennai,2,823,0.15,1399.1,Mobile App,Delivered
+ORD0404,2025-06-25,CUST117,Fashion,Jeans,Chennai,3,1285,0.1,3469.5,Website,Delivered
+ORD0405,2025-05-17,CUST068,Electronics,Wireless Mouse,Delhi,1,2776,0.0,2776.0,Website,Delivered
+ORD0406,2025-10-01,CUST042,Home & Kitchen,Water Bottle,Hyderabad,2,1174,0.05,2230.6,Marketplace,Delivered
+ORD0407,2025-01-26,CUST092,Fashion,T-Shirt,Delhi,1,454,0.0,454.0,Mobile App,Delivered
+ORD0408,2025-07-19,CUST052,Fashion,Jeans,Hyderabad,2,942,0.15,1601.4,Marketplace,Delivered
+ORD0409,2025-12-14,CUST134,Beauty,Perfume,Hyderabad,2,293,0.1,527.4,Website,Delivered
+ORD0410,2025-01-02,CUST142,Home & Kitchen,Water Bottle,Hyderabad,2,973,0.05,1848.7,Mobile App,Delivered
+ORD0411,2025-07-24,CUST023,Home & Kitchen,Cookware Set,Delhi,2,2209,0.05,4197.1,Marketplace,Delivered
+ORD0412,2025-08-26,CUST134,Electronics,Power Bank,Pune,3,4379,0.15,11166.45,Marketplace,Delivered
+ORD0413,2025-02-22,CUST107,Fashion,Sneakers,Pune,2,1394,0.0,2788.0,Marketplace,Delivered
+ORD0414,2025-01-17,CUST149,Electronics,Power Bank,Pune,1,1034,0.0,1034.0,Marketplace,Delivered
+ORD0415,2025-06-18,CUST010,Sports,Skipping Rope,Mumbai,1,2416,0.0,2416.0,Website,Delivered
+ORD0416,2025-05-12,CUST082,Beauty,Face Wash,Pune,2,255,0.1,459.0,Website,Delivered
+ORD0417,2025-07-31,CUST112,Beauty,Perfume,Hyderabad,2,785,0.0,1570.0,Website,Delivered
+ORD0418,2025-05-15,CUST137,Home & Kitchen,Water Bottle,Delhi,1,727,0.15,617.95,Mobile App,Delivered
+ORD0419,2025-02-20,CUST010,Sports,Running Shoes,Pune,3,491,0.0,1473.0,Mobile App,Delivered
+ORD0420,2025-10-10,CUST074,Electronics,Wireless Mouse,Chennai,1,3279,0.0,3279.0,Marketplace,Delivered
+ORD0421,2025-10-14,CUST064,Sports,Yoga Mat,Delhi,1,2167,0.05,2058.65,Marketplace,Delivered
+ORD0422,2025-06-26,CUST139,Fashion,Jeans,Mumbai,2,2435,0.05,4626.5,Marketplace,Delivered
+ORD0423,2025-11-06,CUST065,Home & Kitchen,Mixer,Hyderabad,1,1111,0.1,999.9,Marketplace,Delivered
+ORD0424,2025-07-05,CUST076,Home & Kitchen,Mixer,Mumbai,1,1612,0.05,1531.4,Website,Returned
+ORD0425,2025-11-25,CUST032,Fashion,Backpack,Pune,1,1527,0.1,1374.3,Mobile App,Delivered
+ORD0426,2025-12-21,CUST143,Beauty,Face Wash,Hyderabad,1,788,0.1,709.2,Marketplace,Delivered
+ORD0427,2025-08-07,CUST123,Electronics,Bluetooth Speaker,Chennai,3,4234,0.0,12702.0,Marketplace,Delivered
+ORD0428,2025-11-21,CUST028,Home & Kitchen,Cookware Set,Bengaluru,1,1257,0.05,1194.15,Website,Returned
+ORD0429,2025-02-25,CUST105,Beauty,Moisturizer,Pune,1,985,0.0,985.0,Marketplace,Delivered
+ORD0430,2025-12-02,CUST036,Beauty,Perfume,Delhi,1,1163,0.15,988.55,Mobile App,Delivered
+ORD0431,2025-12-15,CUST028,Home & Kitchen,Mixer,Mumbai,3,1906,0.1,5146.2,Marketplace,Delivered
+ORD0432,2025-10-21,CUST150,Fashion,T-Shirt,Hyderabad,1,550,0.1,495.0,Mobile App,Delivered
+ORD0433,2025-02-17,CUST051,Home & Kitchen,Water Bottle,Bengaluru,3,2679,0.1,7233.3,Mobile App,Delivered
+ORD0434,2025-11-01,CUST076,Beauty,Face Wash,Pune,2,1166,0.05,2215.4,Mobile App,Delivered
+ORD0435,2025-02-14,CUST146,Electronics,Smart Watch,Chennai,1,2698,0.15,2293.3,Website,Delivered
+ORD0436,2025-09-23,CUST042,Beauty,Perfume,Delhi,1,695,0.0,695.0,Website,Delivered
+ORD0437,2025-08-01,CUST049,Fashion,Sneakers,Delhi,4,1516,0.0,6064.0,Website,Delivered
+ORD0438,2025-10-19,CUST122,Electronics,Headphones,Hyderabad,2,2694,0.05,5118.6,Mobile App,Delivered
+ORD0439,2025-07-01,CUST025,Sports,Dumbbells,Hyderabad,1,1232,0.0,1232.0,Website,Delivered
+ORD0440,2025-06-02,CUST127,Fashion,T-Shirt,Pune,1,1516,0.05,1440.2,Mobile App,Delivered
+ORD0441,2025-07-30,CUST135,Fashion,Jacket,Chennai,3,1820,0.15,4641.0,Website,Returned
+ORD0442,2025-09-03,CUST081,Home & Kitchen,Mixer,Hyderabad,1,823,0.1,740.7,Website,Delivered
+ORD0443,2025-05-26,CUST057,Electronics,Headphones,Bengaluru,3,2832,0.1,7646.4,Mobile App,Delivered
+ORD0444,2025-07-07,CUST027,Beauty,Sunscreen,Bengaluru,1,1438,0.0,1438.0,Website,Delivered
+ORD0445,2025-05-26,CUST112,Electronics,Smart Watch,Chennai,1,1570,0.05,1491.5,Website,Delivered
+ORD0446,2025-02-07,CUST137,Home & Kitchen,Mixer,Bengaluru,2,1752,0.0,3504.0,Mobile App,Delivered
+ORD0447,2025-07-13,CUST150,Home & Kitchen,Water Bottle,Hyderabad,1,2464,0.15,2094.4,Website,Delivered
+ORD0448,2025-04-18,CUST122,Beauty,Face Wash,Delhi,1,1057,0.1,951.3,Website,Delivered
+ORD0449,2025-02-13,CUST015,Beauty,Shampoo,Chennai,1,194,0.0,194.0,Marketplace,Delivered
+ORD0450,2025-01-07,CUST013,Fashion,Sneakers,Mumbai,1,1902,0.0,1902.0,Website,Delivered
+ORD0451,2025-09-16,CUST068,Electronics,Power Bank,Delhi,1,2493,0.2,1994.4,Website,Delivered
+ORD0452,2025-08-20,CUST099,Fashion,Backpack,Delhi,1,1113,0.1,1001.7,Mobile App,Delivered
+ORD0453,2025-08-04,CUST069,Fashion,Backpack,Hyderabad,1,1690,0.0,1690.0,Marketplace,Delivered
+ORD0454,2025-05-08,CUST035,Electronics,Smart Watch,Bengaluru,2,1643,0.05,3121.7,Website,Delivered
+ORD0455,2025-03-11,CUST041,Beauty,Perfume,Hyderabad,2,692,0.0,1384.0,Website,Delivered
+ORD0456,2025-08-02,CUST084,Fashion,T-Shirt,Delhi,1,1414,0.15,1201.9,Mobile App,Delivered
+ORD0457,2025-10-20,CUST064,Home & Kitchen,Mixer,Mumbai,2,2430,0.1,4374.0,Website,Delivered
+ORD0458,2025-05-28,CUST024,Sports,Yoga Mat,Pune,1,2478,0.0,2478.0,Website,Delivered
+ORD0459,2025-02-17,CUST095,Electronics,Bluetooth Speaker,Bengaluru,3,3758,0.05,10710.3,Mobile App,Delivered
+ORD0460,2025-08-11,CUST102,Home & Kitchen,Bedsheet,Chennai,1,2143,0.15,1821.55,Website,Delivered
+ORD0461,2025-05-06,CUST069,Beauty,Sunscreen,Delhi,2,852,0.0,1704.0,Mobile App,Delivered
+ORD0462,2025-08-06,CUST090,Sports,Dumbbells,Chennai,1,3305,0.05,3139.75,Website,Delivered
+ORD0463,2025-07-27,CUST055,Fashion,Sneakers,Bengaluru,1,1744,0.15,1482.4,Website,Delivered
+ORD0464,2025-07-18,CUST064,Beauty,Moisturizer,Chennai,2,605,0.05,1149.5,Website,Delivered
+ORD0465,2025-09-28,CUST094,Beauty,Shampoo,Mumbai,1,1422,0.05,1350.9,Marketplace,Delivered
+ORD0466,2025-06-15,CUST014,Sports,Skipping Rope,Pune,1,1097,0.05,1042.15,Website,Delivered
+ORD0467,2025-02-11,CUST135,Home & Kitchen,Cookware Set,Mumbai,1,2212,0.1,1990.8,Mobile App,Delivered
+ORD0468,2025-01-06,CUST125,Electronics,Wireless Mouse,Mumbai,2,3470,0.0,6940.0,Mobile App,Delivered
+ORD0469,2025-09-08,CUST129,Beauty,Moisturizer,Pune,1,1385,0.0,1385.0,Website,Delivered
+ORD0470,2025-01-16,CUST059,Electronics,Power Bank,Delhi,1,2336,0.15,1985.6,Website,Delivered
+ORD0471,2025-03-16,CUST103,Home & Kitchen,Water Bottle,Delhi,2,1853,0.05,3520.7,Mobile App,Delivered
+ORD0472,2025-05-12,CUST020,Fashion,Sneakers,Mumbai,1,2192,0.1,1972.8,Mobile App,Delivered
+ORD0473,2025-11-03,CUST022,Home & Kitchen,Desk Lamp,Bengaluru,1,688,0.0,688.0,Mobile App,Delivered
+ORD0474,2025-10-27,CUST103,Home & Kitchen,Desk Lamp,Pune,3,1163,0.0,3489.0,Website,Delivered
+ORD0475,2025-04-09,CUST103,Sports,Cricket Bat,Mumbai,3,3207,0.2,7696.8,Website,Delivered
+ORD0476,2025-01-12,CUST099,Electronics,Power Bank,Pune,3,4165,0.0,12495.0,Marketplace,Returned
+ORD0477,2025-07-04,CUST029,Sports,Yoga Mat,Pune,4,1931,0.0,7724.0,Website,Delivered
+ORD0478,2025-04-24,CUST062,Fashion,Jeans,Mumbai,1,2429,0.15,2064.65,Website,Delivered
+ORD0479,2025-10-27,CUST098,Sports,Running Shoes,Hyderabad,2,1325,0.15,2252.5,Mobile App,Cancelled
+ORD0480,2025-09-10,CUST030,Fashion,Jeans,Delhi,1,2461,0.0,2461.0,Website,Cancelled
+ORD0481,2025-02-16,CUST130,Home & Kitchen,Mixer,Mumbai,2,1666,0.0,3332.0,Website,Delivered
+ORD0482,2025-02-24,CUST067,Electronics,Bluetooth Speaker,Pune,2,1182,0.05,2245.8,Website,Delivered
+ORD0483,2025-05-26,CUST085,Sports,Cricket Bat,Hyderabad,1,2820,0.1,2538.0,Website,Delivered
+ORD0484,2025-11-09,CUST111,Sports,Cricket Bat,Delhi,1,791,0.05,751.45,Website,Delivered
+ORD0485,2025-06-19,CUST033,Home & Kitchen,Bedsheet,Bengaluru,2,801,0.05,1521.9,Marketplace,Delivered
+ORD0486,2025-06-10,CUST107,Sports,Dumbbells,Delhi,1,2831,0.1,2547.9,Mobile App,Delivered
+ORD0487,2025-02-19,CUST106,Home & Kitchen,Cookware Set,Mumbai,4,1002,0.15,3406.8,Mobile App,Delivered
+ORD0488,2025-04-14,CUST089,Electronics,Smart Watch,Pune,1,2497,0.15,2122.45,Mobile App,Delivered
+ORD0489,2025-08-18,CUST131,Fashion,T-Shirt,Mumbai,1,1080,0.05,1026.0,Marketplace,Delivered
+ORD0490,2025-04-04,CUST129,Fashion,T-Shirt,Bengaluru,2,914,0.0,1828.0,Website,Delivered
+ORD0491,2025-01-29,CUST143,Electronics,Wireless Mouse,Hyderabad,1,1696,0.15,1441.6,Website,Returned
+ORD0492,2025-08-20,CUST026,Fashion,T-Shirt,Pune,4,1054,0.1,3794.4,Website,Delivered
+ORD0493,2025-12-28,CUST123,Home & Kitchen,Mixer,Chennai,1,1422,0.05,1350.9,Mobile App,Delivered
+ORD0494,2025-09-05,CUST046,Electronics,Wireless Mouse,Chennai,3,3053,0.1,8243.1,Marketplace,Delivered
+ORD0495,2025-01-31,CUST011,Sports,Skipping Rope,Delhi,1,1950,0.2,1560.0,Website,Delivered
+ORD0496,2025-02-07,CUST148,Sports,Skipping Rope,Mumbai,2,1293,0.05,2456.7,Website,Delivered
+ORD0497,2025-11-09,CUST115,Electronics,Wireless Mouse,Bengaluru,1,3284,0.1,2955.6,Mobile App,Delivered
+ORD0498,2025-08-04,CUST016,Home & Kitchen,Cookware Set,Mumbai,1,318,0.15,270.3,Website,Delivered
+ORD0499,2025-06-27,CUST077,Electronics,Wireless Mouse,Hyderabad,1,1227,0.0,1227.0,Mobile App,Delivered
+ORD0500,2025-03-01,CUST055,Electronics,Smart Watch,Bengaluru,1,4764,0.05,4525.8,Website,Delivered
